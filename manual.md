@@ -1,3 +1,7 @@
+<div align="right">
+     English / <a href="https://github.com/takkii/picture/wiki/manual_ja">Japanese</a>
+</div>
+
 ### This project is Take a face Picture.
 
 > how to use is simple
