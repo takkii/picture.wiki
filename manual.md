@@ -7,6 +7,10 @@ pip3 install bakachon
 
 git clone git@github.com:takkii/picture.git
 
+cd picture
+
+mkdir images
+
 python run.py
 ```
 
