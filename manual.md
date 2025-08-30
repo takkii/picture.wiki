@@ -16,4 +16,6 @@ pip3 install -r requirements.txt
 python run.py
 ```
 
+> Env, Surface Pro3 (Windows 11 pro)
+
 _※ Do it like this, User test passed._
