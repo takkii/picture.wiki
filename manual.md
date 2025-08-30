@@ -16,4 +16,4 @@ pip3 install -r requirements.txt
 python run.py
 ```
 
-_※ Do it like this_
+_※ Do it like this, User test passed._
