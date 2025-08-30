@@ -13,6 +13,7 @@ mkdir images
 
 pip3 install -r requirements.txt
 
+# Stop, Ctrl+C
 python run.py
 ```
 
