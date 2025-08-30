@@ -17,7 +17,7 @@ mkdir images
 
 pip3 install -r requirements.txt
 
-# 停止、Ctrl+Cですが通常はqでよいです。
+# 停止、端末上でCtrl+Cですが通常opencvのウインドウ内qでよいです。
 python run.py
 ```
 
