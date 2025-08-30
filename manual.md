@@ -11,6 +11,8 @@ cd picture
 
 mkdir images
 
+pip3 install -r requirements.txt
+
 python run.py
 ```
 
