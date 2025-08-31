@@ -19,6 +19,12 @@ pip3 install -r requirements.txt
 
 # 停止、端末上でCtrl+Cですが通常opencvのウインドウ内qでよいです。
 python run.py
+
+# ログ
+cd picture/tools
+
+# フォルダー 削除 yes/no(保留)
+ruby cleaner.rb
 ```
 
 > 動作環境、Surface Pro3 (Windows 11 pro)
