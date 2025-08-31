@@ -19,6 +19,12 @@ pip3 install -r requirements.txt
 
 # Stop, Ctrl+C
 python run.py
+
+# log
+cd picture/tools
+
+# folder delete yes/no(hold)
+ruby cleaner.rb
 ```
 
 > Env, Surface Pro3 (Windows 11 pro)
