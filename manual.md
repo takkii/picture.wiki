@@ -18,6 +18,12 @@ mkdir images
 pip3 install -r requirements.txt
 
 # Stop, Ctrl+C
+python take.py
+
+# jpg → gif convert, create Image/face.gif
+python convert.py
+
+# hold/face.gif | Images/face.gif
 python run.py
 
 # log
@@ -25,12 +31,6 @@ cd picture/tools
 
 # folder delete yes/no(hold)
 ruby cleaner.rb
-
-# jpg → gif convert, create Image/face.gif
-python convert.py
-
-# hold/face.gif | Images/face.gif
-python run.py
 ```
 
 > Env, Surface Pro3 (Windows 11 pro)
