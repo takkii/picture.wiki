@@ -18,7 +18,7 @@ mkdir images
 pip3 install -r requirements.txt
 
 # 停止、端末上でCtrl+Cですが通常opencvのウインドウ内qでよいです。
-python run.py
+python take.py
 
 # jpg → gif 拡張子変換、Image/face.gifを生成します。
 python convert.py
