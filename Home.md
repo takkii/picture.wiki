@@ -1,6 +1,7 @@
 Welcome to the picture [wiki](https://github.com/takkii/picture/wiki/manual)!
 
 ```markdown
+# ./picture
 golden-eagleとbakachonを併用できます。
 
 # jpg → gif 拡張子変換、Image/face.gifを生成します。
