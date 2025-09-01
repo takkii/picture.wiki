@@ -1,18 +1,13 @@
 Welcome to the picture [wiki](https://github.com/takkii/picture/wiki/manual)!
 
 ```markdown
-# 日本語で書きます。
-※ golden-eagleとbakachonを併用するとき、
+golden-eagleとbakachonを併用できます。
 
-bakachonで撮影した顔写真をpaint.netなど、
+# jpg → gif 拡張子変換、Image/face.gifを生成します。
+python convert.py
 
-画像編集ソフトで動作するように加工してください。
-
-データ加工が必要なのは、
-
-現像がすべて出来なかった昔の※ばかちょんカメラのようで、
-
-ポンコツさはくだらない愛らしさがありますね。
+# hold/face.gif(比較元) | Images/face.gif(比較先)
+python run.py
 ```
 
-※ 特許認定されているカメラなので、名称を伏せました。わかる人にはわかるはず。
+※ 写真機のみならず、精度評価もあわせてお使いください。
