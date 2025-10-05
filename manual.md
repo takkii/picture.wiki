@@ -33,4 +33,4 @@ cd picture/tools
 ruby cleaner.rb
 ```
 
-※ Cleared, Take a picture in bakachon.
+※ Cleared, Take a picture in bakachon and function converted to jpeg → gif images.
