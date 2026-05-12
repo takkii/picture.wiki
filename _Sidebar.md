@@ -1,1 +1,1 @@
-> Use in combination golden-eagle and bakachon.
+> bakachon is part of the hyokaproject.
